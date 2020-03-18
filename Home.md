@@ -11,9 +11,8 @@ I am a network engineer by profession, but I am passionate about many areas of t
 * Articles & blogs
 
 ### Technical Interests
-
-# Areas of Interest
 * Azure
+* CDN
 * Python
 * Bash
 * Powershell
@@ -21,5 +20,5 @@ I am a network engineer by profession, but I am passionate about many areas of t
 * Auditing
 * Forensics
 * Security
-* Deep Web
+* Cryptocurrency
 
