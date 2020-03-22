@@ -15,5 +15,5 @@ Update the packages and install UFW: <br>
 Guide [here.](https://wiki.debian.org/Gnome)
 
 ## Install Git
-`sudp apt install git`
+`sudo apt install git`
 To clone files, use the command `git clone git://github.com/example
