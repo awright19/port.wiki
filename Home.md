@@ -11,9 +11,10 @@ I am a network engineer by profession, but I am passionate about many areas of t
 * Articles & blogs
 
 ### Technical Interests
+* Python
+* AWS
 * Azure
 * CDN
-* Python
 * Bash
 * Powershell
 * Penetration testing
